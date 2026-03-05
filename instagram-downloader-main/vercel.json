@@ -1,0 +1,21 @@
+{
+    "version": 2,
+    "buildCommand": "cd frontend && yarn install && yarn build",
+    "outputDirectory": "frontend/build",
+    "installCommand": "echo skip",
+    "framework": null,
+    "env": {
+        "INSFORGE_BASE_URL": "https://ba4aah4p.us-east.insforge.app",
+        "INSFORGE_API_KEY": "ik_92789fef752cff89c964d9cae08b7a85"
+    },
+    "rewrites": [
+        {
+            "source": "/api/:path*",
+            "destination": "/api/:path*"
+        },
+        {
+            "source": "/((?!api/).*)",
+            "destination": "/index.html"
+        }
+    ]
+}

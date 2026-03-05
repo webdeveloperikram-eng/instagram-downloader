@@ -1,0 +1,74 @@
+{
+  "timestamp": "2026-03-05T16:48:58.965164",
+  "total_tests": 11,
+  "passed_tests": 9,
+  "success_rate": "81.8%",
+  "test_results": [
+    {
+      "test": "Root Endpoint",
+      "success": true,
+      "details": "Status 200",
+      "timestamp": "2026-03-05T16:48:55.657222"
+    },
+    {
+      "test": "Set Instagram Cookies",
+      "success": true,
+      "details": "Status 200",
+      "timestamp": "2026-03-05T16:48:55.758753"
+    },
+    {
+      "test": "Instagram Fetch - Valid URL",
+      "success": true,
+      "details": "Status 200",
+      "timestamp": "2026-03-05T16:48:56.485492"
+    },
+    {
+      "test": "Instagram Fetch - Valid URL",
+      "success": false,
+      "details": "API returned success=false: Could not fetch video. Instagram requires authentication for most content. Please set your Instagram cookies using the 'Set Cookies' option to access videos.",
+      "timestamp": "2026-03-05T16:48:56.486089"
+    },
+    {
+      "test": "Instagram Fetch - Invalid URL",
+      "success": true,
+      "details": "Status 400",
+      "timestamp": "2026-03-05T16:48:56.605717"
+    },
+    {
+      "test": "Instagram Fetch - Empty URL",
+      "success": true,
+      "details": "Status 400",
+      "timestamp": "2026-03-05T16:48:56.725540"
+    },
+    {
+      "test": "Fetch by Username - Valid",
+      "success": true,
+      "details": "Status 200",
+      "timestamp": "2026-03-05T16:48:58.634388"
+    },
+    {
+      "test": "Fetch by Username - Invalid",
+      "success": true,
+      "details": "Status 400",
+      "timestamp": "2026-03-05T16:48:58.738694"
+    },
+    {
+      "test": "Fetch by Username - Empty",
+      "success": true,
+      "details": "Status 400",
+      "timestamp": "2026-03-05T16:48:58.852876"
+    },
+    {
+      "test": "Stats Endpoint",
+      "success": true,
+      "details": "Status 200",
+      "timestamp": "2026-03-05T16:48:58.964320"
+    },
+    {
+      "test": "Instagram Download",
+      "success": false,
+      "details": "Skipped - no valid video URL from fetch test",
+      "timestamp": "2026-03-05T16:48:58.964895"
+    }
+  ]
+}

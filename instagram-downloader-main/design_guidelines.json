@@ -1,0 +1,126 @@
+{
+  "identity": {
+    "name": "Instagram Video Downloader",
+    "persona": "E1: The Anti-AI Designer",
+    "tone": "Technical, Minimalist, Precision-Tool",
+    "theme_mode": "dark"
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Manrope, sans-serif",
+      "body": "IBM Plex Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl md:text-6xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-xl md:text-2xl font-medium",
+      "body": "text-base md:text-lg leading-relaxed text-zinc-400",
+      "label": "text-xs font-mono uppercase tracking-widest text-zinc-500"
+    },
+    "installation": "Import from Google Fonts: Manrope (400, 600, 800) and IBM Plex Sans (400, 500). JetBrains Mono for data display."
+  },
+  "colors": {
+    "palette": {
+      "background": "#09090b",
+      "surface": "#18181b",
+      "surface_highlight": "#27272a",
+      "border": "rgba(255, 255, 255, 0.1)",
+      "text_primary": "#fafafa",
+      "text_secondary": "#a1a1aa",
+      "text_muted": "#52525b",
+      "accent": "#ffffff",
+      "accent_foreground": "#000000",
+      "error": "#ef4444",
+      "success": "#10b981"
+    },
+    "usage": {
+      "body_bg": "bg-[#09090b]",
+      "card_bg": "bg-[#18181b]",
+      "border_default": "border-white/10",
+      "text_main": "text-zinc-50",
+      "text_dim": "text-zinc-400",
+      "primary_btn_bg": "bg-white hover:bg-zinc-200",
+      "primary_btn_text": "text-black"
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "section_spacing": "py-24 md:py-32",
+      "element_spacing": "gap-8"
+    },
+    "structure": {
+      "header": "Fixed, blurred glass effect (bg-[#09090b]/80 backdrop-blur-xl border-b border-white/5)",
+      "hero": "Centered, vertical flow. Large input field dominance.",
+      "results_grid": "Masonry layout or responsive grid (grid-cols-1 md:grid-cols-2 lg:grid-cols-3) with gap-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "h-12 px-8 rounded-md bg-white text-black font-semibold text-sm uppercase tracking-wide transition-all hover:bg-zinc-200 hover:scale-[1.02] active:scale-[0.98]",
+      "secondary": "h-12 px-8 rounded-md bg-zinc-800 text-white font-medium text-sm border border-zinc-700 hover:bg-zinc-700 transition-all",
+      "icon": "p-3 rounded-full bg-zinc-900 text-white border border-zinc-800 hover:bg-zinc-800 transition-all"
+    },
+    "inputs": {
+      "main_search": "h-16 w-full bg-zinc-900/50 border border-zinc-800 rounded-lg px-6 text-lg text-white placeholder:text-zinc-600 focus:outline-none focus:ring-2 focus:ring-zinc-700 focus:border-transparent transition-all",
+      "label_style": "block text-xs font-mono text-zinc-500 mb-2 ml-1"
+    },
+    "cards": {
+      "video_card": "group relative overflow-hidden rounded-xl bg-zinc-900 border border-white/5 transition-all hover:border-white/20",
+      "thumbnail": "aspect-[9/16] w-full object-cover bg-zinc-800",
+      "overlay": "absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "glow": "shadow-[0_0_40px_-10px_rgba(255,255,255,0.1)]",
+      "card_hover": "shadow-2xl shadow-black/50"
+    },
+    "borders": {
+      "subtle": "border border-white/5",
+      "highlight": "border border-white/20"
+    },
+    "textures": {
+      "noise": "url('/noise.png') opacity-[0.03] mix-blend-overlay pointer-events-none fixed inset-0 z-50",
+      "background_image": "https://images.unsplash.com/photo-1640346876473-f76a73c71539?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGRhcmslMjBnZW9tZXRyaWMlMjB0ZXh0dXJlJTIwbWluaW1hbGlzdHxlbnwwfHx8fDE3NzI3MjgxNzF8MA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "motion": {
+    "transitions": "transition-all duration-300 ease-out",
+    "hover_effects": "hover:-translate-y-1",
+    "loading_state": "animate-pulse bg-zinc-800"
+  },
+  "accessibility": {
+    "contrast": "Ensure text is zinc-400 or lighter on zinc-900 backgrounds.",
+    "focus_states": "focus:ring-2 focus:ring-white/20 focus:outline-none",
+    "reduced_motion": "respect-reduced-motion"
+  },
+  "assets": {
+    "icons_library": "lucide-react",
+    "image_urls": {
+      "background_texture": "https://images.unsplash.com/photo-1640346876473-f76a73c71539?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGRhcmslMjBnZW9tZXRyaWMlMjB0ZXh0dXJlJTIwbWluaW1hbGlzdHxlbnwwfHx8fDE3NzI3MjgxNzF8MA&ixlib=rb-4.1.0&q=85",
+      "section_texture": "https://images.unsplash.com/photo-1762258344624-52d8c3b74c66?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRhcmslMjBnZW9tZXRyaWMlMjB0ZXh0dXJlJTIwbWluaW1hbGlzdHxlbnwwfHx8fDE3NzI3MjgxNzF8MA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "instructions_to_main_agent": [
+    "CRITICAL: Use 'data-testid' on ALL interactive elements (buttons, inputs, cards).",
+    "THEME: Force dark mode. Do not implement a light mode toggle. The app is strictly dark.",
+    "LAYOUT: The main input section should be vertically centered (min-h-[60vh]) if no results are shown.",
+    "STATE: Handle 'Loading', 'Empty', and 'Error' states explicitly. Use skeleton loaders for the video grid.",
+    "BACKEND: The app uses a backend scraper. Show a 'Fetching...' spinner that might take a few seconds.",
+    "NOISE: Add a fixed full-screen div with the noise texture overlay to give it a cinematic grain.",
+    "FONTS: Import Manrope and IBM Plex Sans in the index.css or index.html.",
+    "SHADCN: Customize Shadcn components to match the zinc-950/zinc-900 palette. Remove default bluish borders.",
+    "VIDEO PLAYER: Use a standard HTML5 video tag or a simple React wrapper. Keep controls minimal.",
+    "DOWNLOAD: Ensure the download button triggers a direct file download (handle blob/headers if needed).",
+    "RESPONSIVE: On mobile, the grid becomes 1 column. Inputs remain large and touch-friendly."
+  ],
+  "universal_guidelines": [
+    "Do not use generic 'Inter' font for headings.",
+    "Do not use gradients for buttons. Solid white vs Solid black.",
+    "Avoid 'Vercel' look. Go for 'Hacker/Pro Tool' look.",
+    "Spacing should be generous (gap-8, p-8) to avoid clutter.",
+    "Use 'sonner' for toast notifications (e.g., 'Download started', 'Error fetching video')."
+  ]
+}
